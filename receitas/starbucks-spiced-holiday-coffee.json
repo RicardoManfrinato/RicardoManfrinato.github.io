@@ -1,0 +1,23 @@
+{
+  "id": "starbucks-spiced-holiday-coffee",
+  "titulo": "Starbucks Spiced Holiday Coffee",
+  "categoria": "Bebidas",
+  "tempoPreparo": "Não informado",
+  "rendimento": "Não informado",
+  "imagem": "",
+  "descricao": "Fonte: PDF Starbucks Coffee Recipes, página 8.",
+  "ingredientes": [
+    "2/3 C. ground Starbucks Christmas Blend or other dark roast coffee",
+    "4 cinnamon sticks, crushed or broken into small pieces",
+    "6 C. water",
+    "1/2 tsp. ground cardamom",
+    "2/3 C. honey",
+    "Half-and-half or milk"
+  ],
+  "modoPreparo": [
+    "Mix together the coffee and cinnamon sticks. Using the coffee-cinnamon mixture and the water, brew coffee by your customary brewing method.",
+    "Add the cardamom and honey to the hot coffee and stir until the honey dissolves.",
+    "Serve warm. Pour about 2/3 cup coffee into each glass. Pass the half-and-half or milk.",
+    "<<<9>>>"
+  ]
+}

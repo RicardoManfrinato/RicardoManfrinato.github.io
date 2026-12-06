@@ -1,0 +1,20 @@
+{
+  "id": "harvest-coffee-cider",
+  "titulo": "Harvest Coffee Cider",
+  "categoria": "Bebidas",
+  "tempoPreparo": "Não informado",
+  "rendimento": "10 porções",
+  "imagem": "",
+  "descricao": "Fonte: PDF Starbucks Coffee Recipes, página 9.",
+  "ingredientes": [
+    "1/4 tsp. ground cinnamon",
+    "1/4 cup firmly packed brown sugar",
+    "1 cup apple juice",
+    "3 cups cold water",
+    "1/4 cup ground MAXWELL HOUSE Coffee, any variety"
+  ],
+  "modoPreparo": [
+    "Place coffee in filter in brew basket of coffee maker; sprinkle with cinnamon. Place sugar and apple juice in empty pot of coffee maker. Add water to coffee maker; brew. When brewing is complete, stir until well mixed.",
+    "Serves 10"
+  ]
+}

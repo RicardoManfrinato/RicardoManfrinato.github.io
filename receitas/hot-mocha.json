@@ -1,0 +1,20 @@
+{
+  "id": "hot-mocha",
+  "titulo": "Hot Mocha",
+  "categoria": "Bebidas",
+  "tempoPreparo": "Prep Time: 5 minutes / Cooking Time: 6 minutes",
+  "rendimento": "4 porções de 6 oz.",
+  "imagem": "",
+  "descricao": "Fonte: PDF Starbucks Coffee Recipes, página 12. Add coffee crystals to an old favorite for an added treat.",
+  "ingredientes": [
+    "2 tablespoons sugar",
+    "2 tablespoons unsweetened cocoa powder",
+    "2 teaspoons instant coffee crystals",
+    "3 cups skim milk",
+    "1/2 teaspoon vanilla"
+  ],
+  "modoPreparo": [
+    "In a medium saucepan stir together sugar, cocoa powder, and coffee crystals. Gradually stir in milk until smooth. Heat over medium heat until warm. Remove from heat; stir in vanilla. Makes 4 (6-ounce) servings.",
+    "<<<13>>>"
+  ]
+}

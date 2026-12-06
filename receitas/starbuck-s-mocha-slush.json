@@ -1,0 +1,19 @@
+{
+  "id": "starbuck-s-mocha-slush",
+  "titulo": "Starbuck's Mocha Slush",
+  "categoria": "Bebidas",
+  "tempoPreparo": "Não informado",
+  "rendimento": "4 copos",
+  "imagem": "",
+  "descricao": "Fonte: PDF Starbucks Coffee Recipes, página 7.",
+  "ingredientes": [
+    "6 C. double-strength freshly-brewed dark roast coffee",
+    "2/3 C. unsweetened cocoa powder, plus additional for garnish",
+    "2 C. nonfat milk"
+  ],
+  "modoPreparo": [
+    "Fill ice cube trays with half of the brewed coffee and place in the freezer. In a bowl, combine the remaining brewed coffee, cocoa powder and milk and stir to dissolve the cocoa. Cover and chill.",
+    "When the ice cubes have frozen, transfer them to a kitchen towel and, using a hammer or mallet, crush the cubes. Fill 4 glasses with the crushed ice and divide the coffee-cocoa mixture evenly among them. Dust the top with cocoa powder and serve.",
+    "<<<8>>>"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "starbuck-s-double-chocolate-chip-creme-frappucino",
+  "titulo": "Starbuck's Double Chocolate Chip Crème Frappucino",
+  "categoria": "Bebidas",
+  "tempoPreparo": "Não informado",
+  "rendimento": "4 copos altos",
+  "imagem": "",
+  "descricao": "Fonte: PDF Starbucks Coffee Recipes, página 6.",
+  "ingredientes": [
+    "4 tablespoon chocolate syrup",
+    "4 tablespoon chocolate chips",
+    "4 cups double-strength freshly brewed Espresso",
+    "Chopped or crushed ice",
+    "Whipped cream (optional)",
+    "Chocolate syrup (for drizzle, optional)"
+  ],
+  "modoPreparo": [
+    "Fill blender half full with chopped or crushed ice. Add all ingredients (except whipped cream) and blend until thick and still icy. Pour into 4 tall glasses, top with whipping cream and drizzle chocolate over the whipped cream."
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "starbuck-s-caramel-macchiato",
+  "titulo": "Starbuck's Caramel Macchiato",
+  "categoria": "Bebidas",
+  "tempoPreparo": "Não informado",
+  "rendimento": "Não informado",
+  "imagem": "",
+  "descricao": "Fonte: PDF Starbucks Coffee Recipes, página 6. Caramel Macchiato The average coffee mug is probably equivalent to a Tall (12-oz/355 mL). I am not following precise Starbucks standards, though if you must know it's properly one shot of espresso, about .75 oz syrup (.25 oz per 4 oz liquid capacity).",
+  "ingredientes": [
+    "milk",
+    "espresso",
+    "vanilla syrup",
+    "your favorite caramel sauce"
+  ],
+  "modoPreparo": [
+    "In a regular-sized coffee mug, add vanilla syrup and steamed milk. Top with milk foam and add freshly brewed espresso through the foam. Drizzle with caramel sauce."
+  ]
+}

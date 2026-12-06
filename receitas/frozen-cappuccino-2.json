@@ -1,0 +1,21 @@
+{
+  "id": "frozen-cappuccino-2",
+  "titulo": "Frozen Cappuccino #2",
+  "categoria": "Bebidas",
+  "tempoPreparo": "Não informado",
+  "rendimento": "1 porção",
+  "imagem": "",
+  "descricao": "Fonte: PDF Starbucks Coffee Recipes, página 9. This frozen coffee shake is made with evaporated skimmed milk and is rich and creamy, without the added fat.",
+  "ingredientes": [
+    "1/3 cup brewed coffee, frozen in cubes",
+    "1/4 cup evaporated skim milk",
+    "2 teaspoons granulated sugar",
+    "2 teaspoons coffee syrup",
+    "1/8 teaspoon ground cinnamon"
+  ],
+  "modoPreparo": [
+    "In a blender, combine frozen coffee cubes, evaporated skim milk, sugar, syrup, and cinnamon to taste. Purée until very smooth and frothy.",
+    "Serves 1",
+    "<<<10>>>"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "starbuck-s-old-fashioned-coffee-cake",
+  "titulo": "Starbuck's Old Fashioned Coffee Cake",
+  "categoria": "Doces",
+  "tempoPreparo": "Não informado",
+  "rendimento": "10 a 12 porções",
+  "imagem": "",
+  "descricao": "Fonte: PDF Starbucks Coffee Recipes, página 21.",
+  "ingredientes": [
+    "For the Streusel: 1-1/2 cups graham cracker crumbs",
+    "For the Streusel: 3/4 cup finely chopped walnuts",
+    "For the Streusel: 3/4 cup brown sugar, firmly packed",
+    "For the Streusel: 1 teaspoon ground cinnamon",
+    "For the Streusel: 1/4 teaspoon ground cardamom",
+    "For the Streusel: 1/2 cup unsalted butter, melted",
+    "For the Cake: 2 cups cake flour",
+    "For the Cake: 1 cup granulated sugar",
+    "For the Cake: 2-1/2 teaspoons baking powder",
+    "For the Cake: 1/2 teaspoon salt",
+    "For the Cake: 1/2 cup unsalted butter, at room temp",
+    "For the Cake: 2 eggs",
+    "For the Cake: 1-1/2 teaspoons vanilla extract",
+    "For the Cake: 1 cup milk"
+  ],
+  "modoPreparo": [
+    "Preheat oven to 350 degrees. Butter and flour a 10-inch tube pan, a 9-inch spring form pan or an 8-inch square pan.",
+    "To make the streusel, in a medium bowl, combine the graham cracker crumbs, walnuts, brown sugar, cinnamon, cardamom, and melted butter. Blend well and set aside.",
+    "To make the cake, sift the flour, sugar, baking powder, and salt into a large bowl. Add the butter, eggs, vanilla, and milk. Beat vigorously until smooth and quite thick, about 1 minute.",
+    "Spread half of the batter into prepared pan and sprinkle with half the streusel mixture. Spoon remaining batter over the streusel and top with remaining streusel. Bake until cake tests done, about 50 minutes. Cool about 20 minutes, then remove cake from pan.",
+    "Serves 10-12",
+    "<<<22>>>"
+  ]
+}

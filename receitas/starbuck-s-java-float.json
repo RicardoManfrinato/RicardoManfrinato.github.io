@@ -1,0 +1,19 @@
+{
+  "id": "starbuck-s-java-float",
+  "titulo": "Starbuck's Java Float",
+  "categoria": "Bebidas",
+  "tempoPreparo": "Não informado",
+  "rendimento": "2 porções",
+  "imagem": "",
+  "descricao": "Fonte: PDF Starbucks Coffee Recipes, página 1. Ingredients:",
+  "ingredientes": [
+    "4 Tbsp. chocolate syrup",
+    "2 cups club soda or sparkling water, chilled",
+    "4 scoops coffee ice cream"
+  ],
+  "modoPreparo": [
+    "In each of 2 tall glasses, stir together 2 Tbsp. of chocolate syrup and 1 cup club soda. Place 2 scoops of ice cream in each glass and serve immediately.",
+    "Serves 2.",
+    "<<<2>>>"
+  ]
+}

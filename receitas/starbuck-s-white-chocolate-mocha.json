@@ -1,0 +1,19 @@
+{
+  "id": "starbuck-s-white-chocolate-mocha",
+  "titulo": "Starbuck's White Chocolate Mocha",
+  "categoria": "Bebidas",
+  "tempoPreparo": "Não informado",
+  "rendimento": "2 canecas",
+  "imagem": "",
+  "descricao": "Fonte: PDF Starbucks Coffee Recipes, página 6.",
+  "ingredientes": [
+    "2/3-cup whole milk",
+    "6 tablespoons white chocolate chips",
+    "coffee",
+    "whipped cream"
+  ],
+  "modoPreparo": [
+    "Add milk and chocolate chips to saucepan and heat until chips are melted. Meanwhile make coffee in espresso machine, pour half of milk mixture in coffee mug and fill rest of mug with coffee (saving enough room for a dollop of whipped cream). Enough for 2 mugs.",
+    "<<<7>>>"
+  ]
+}

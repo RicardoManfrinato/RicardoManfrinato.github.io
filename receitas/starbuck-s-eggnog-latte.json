@@ -1,0 +1,23 @@
+{
+  "id": "starbuck-s-eggnog-latte",
+  "titulo": "Starbuck's Eggnog Latte",
+  "categoria": "Bebidas",
+  "tempoPreparo": "Não informado",
+  "rendimento": "1 bebida de 12 oz.",
+  "imagem": "",
+  "descricao": "Fonte: PDF Starbucks Coffee Recipes, página 8. It’s perfect on a cold, winter morning or for celebrating the holidays with friends and family. Note: You will need an espresso machine with steaming capabilities to create this beverage. Yields one 12 oz. beverage",
+  "ingredientes": [
+    "1/2 cup eggnog",
+    "1/4 cup whole milk",
+    "Starbucks Espresso Roast coffee (ground)",
+    "Pinch of ground nutmeg"
+  ],
+  "modoPreparo": [
+    "1. Combine cold eggnog with cold whole milk. Cold non-fat milk can be substituted for the whole milk.",
+    "2. Using the steaming wand on your espresso machine, steam the eggnog/milk mixture until the temperature reaches 145ºF. Set aside.",
+    "*Eggnog heats and scalds more quickly than milk, so watch your thermometer",
+    "3. Tamp ground espresso into the filter. Pull a shot of espresso and pour in serving mug.",
+    "4. Fill mug with steamed eggnog/milk mixture. Top with 1/4 inch foamed eggnog/milk mixture to the rim of the mug.",
+    "5. Garnish with a sprinkle of ground nutmeg"
+  ]
+}

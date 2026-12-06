@@ -1,0 +1,33 @@
+{
+  "id": "starbuck-s-maple-oat-scones",
+  "titulo": "Starbuck's Maple Oat Scones",
+  "categoria": "Doces",
+  "tempoPreparo": "Não informado",
+  "rendimento": "Não informado",
+  "imagem": "",
+  "descricao": "Fonte: PDF Starbucks Coffee Recipes, página 18.",
+  "ingredientes": [
+    "1/2 c. pecans, roughly chopped",
+    "1 c. quick oats",
+    "1 c. wheat flour",
+    "2 1/2 c. white flour",
+    "2 t. baking powder",
+    "1/2 t. baking soda",
+    "2 T. sugar",
+    "Pinch of salt",
+    "1/2 lb. (2 sticks) cold butter, cut into small pieces",
+    "1 c. half-and-half (up to 1 1/2 c. total if needed)",
+    "Glaze: 2 1/2 c. powdered sugar",
+    "Glaze: 2 T. maple syrup",
+    "Glaze: 1 t. maple extract",
+    "Glaze: pinch of salt",
+    "Glaze: 1 to 2 T. milk"
+  ],
+  "modoPreparo": [
+    "Spread the pecans in a single layer on a baking sheet. Toast at 300°F for 5 minutes, watching closely, then grind in a food processor.",
+    "Combine the oats, flours, baking powder, baking soda, sugar, and salt. Cut in the cold butter with a pastry blender or food processor until no lumps of butter remain.",
+    "Gradually stir in the pecans and half-and-half until the dough holds together without looking wet. Use no more than 1 1/2 cups of half-and-half in total. Divide into two portions, flatten slightly, wrap, and chill for 30 minutes.",
+    "Roll the dough 1/2 inch thick on a floured board and cut into 3-inch squares. Bake on a parchment-lined sheet at 375°F for 13 to 15 minutes, until lightly browned. Let cool.",
+    "Combine the powdered sugar, maple syrup, maple extract, and salt. Stir in 1 to 2 tablespoons of milk until spreadable, then glaze the scones."
+  ]
+}

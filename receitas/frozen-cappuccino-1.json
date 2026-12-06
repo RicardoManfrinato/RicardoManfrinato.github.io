@@ -1,0 +1,20 @@
+{
+  "id": "frozen-cappuccino-1",
+  "titulo": "Frozen Cappuccino #1",
+  "categoria": "Bebidas",
+  "tempoPreparo": "Não informado",
+  "rendimento": "Não informado",
+  "imagem": "",
+  "descricao": "Fonte: PDF Starbucks Coffee Recipes, página 9.",
+  "ingredientes": [
+    "1/3 cup finely ground espresso-roast or other dark-roast coffee",
+    "1 cup hot water (190°)",
+    "3/4 cup vanilla nonfat frozen yogurt",
+    "1/2 cup ice cubes",
+    "1 1/2 tablespoons sugar"
+  ],
+  "modoPreparo": [
+    "1. Put 1/3 cup finely ground espresso- roast coffee or other dark-roast coffee in a paper-lined coffee filter set over a mug. Pour 1 cup hot (190°) water into filter and let drip through. Chill until cool, about 20 minutes.",
+    "2. In a blender, whirl coffee, 3/4 cup vanilla nonfat frozen yogurt, 1/2 cup ice cubes, and 1 1/2 tablespoons sugar until smoothly pureed. Pour into a glass."
+  ]
+}

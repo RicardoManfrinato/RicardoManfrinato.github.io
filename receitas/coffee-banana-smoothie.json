@@ -1,0 +1,21 @@
+{
+  "id": "coffee-banana-smoothie",
+  "titulo": "Coffee Banana Smoothie",
+  "categoria": "Bebidas",
+  "tempoPreparo": "Prep Time: 5 minutes",
+  "rendimento": "2 porções de 1½ xícara",
+  "imagem": "",
+  "descricao": "Fonte: PDF Starbucks Coffee Recipes, página 10. Serve these coffee-flavored energizers for breakfast. Be sure to start with frozen bananas; this makes the drink taste rich and icy like a milk shake.",
+  "ingredientes": [
+    "2 small bananas, peeled, cut up, and frozen",
+    "1-1/2 cups skim milk",
+    "1 8-ounce container low-fat coffee yogurt",
+    "1/4 teaspoon ground cinnamon",
+    "Dash ground nutmeg",
+    "Banana slices (optional)",
+    "Fresh mint (optional)"
+  ],
+  "modoPreparo": [
+    "In a blender container combine frozen bananas, milk, yogurt, cinnamon, and nutmeg. Cover and blend till smooth. To serve, pour into glasses. If desired, garnish with fresh banana slices and mint. Makes 2 (1-1/2-cup) servings"
+  ]
+}

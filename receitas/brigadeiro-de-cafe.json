@@ -1,0 +1,22 @@
+{
+  "id": "brigadeiro-de-cafe",
+  "titulo": "Brigadeiro de café",
+  "categoria": "Doces",
+  "tempoPreparo": "Não informado",
+  "rendimento": "Não informado",
+  "imagem": "",
+  "descricao": "Receita de Brigadeiro de café, enviada pelo usuário.",
+  "ingredientes": [
+    "6 colheres (sopa) de leite em pó (integral ou desnatado)",
+    "2 a 3 colheres (sopa) de cacau em pó 70% (use 2 se quiser mais suave, 3 para sabor mais intenso)",
+    "Cerca de 3 a 4 colheres (sopa) de café coado forte e bem quente (adicione devagar)",
+    "Granulado sem açúcar ou cacau em pó para finalizar (opcional)"
+  ],
+  "modoPreparo": [
+    "Misture os secos: em uma tigela, junte o leite em pó e o cacau 70% até ficar homogêneo.",
+    "Entre com o café: coloque o café bem quente aos poucos, mexendo sempre, até formar uma massa densa, cremosa e brilhante.",
+    "Ajuste o ponto: pare de pôr café assim que a massa encorpar e começar a pesar na colher. Se passar do ponto e ficar mole, acrescente um pouquinho mais de leite em pó.",
+    "Leve para gelar: cubra e deixe na geladeira por 20 a 30 minutos para firmar.",
+    "Modele: umedeça levemente as mãos, enrole as bolinhas e passe no granulado ou cacau, se quiser"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "starbuck-s-caramel-apple-cider",
+  "titulo": "Starbuck's Caramel Apple Cider",
+  "categoria": "Bebidas",
+  "tempoPreparo": "Não informado",
+  "rendimento": "Não informado",
+  "imagem": "",
+  "descricao": "Fonte: PDF Starbucks Coffee Recipes, página 7.",
+  "ingredientes": [
+    "1 teaspoon cinnamon syrup",
+    "1 cup apple juice",
+    "1 tablespoon whipped cream",
+    "1 teaspoon caramel topping"
+  ],
+  "modoPreparo": [
+    "Blend cinnamon syrup with apple juice and heat. Top with whipped cream and caramel syrup."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "starbuck-s-peanut-butter-cookies",
+  "titulo": "Starbuck's Peanut Butter Cookies",
+  "categoria": "Doces",
+  "tempoPreparo": "Não informado",
+  "rendimento": "Não informado",
+  "imagem": "",
+  "descricao": "Fonte: PDF Starbucks Coffee Recipes, página 20. O PDF fornece apenas a instrução de forno para esta receita.",
+  "ingredientes": [
+    "1/2 cup butter",
+    "1/2 cup peanut butter",
+    "1/2 cup brown sugar",
+    "1/2 cup white sugar",
+    "1 egg",
+    "1-1/2 cups flour",
+    "1 teaspoon baking soda",
+    "1/4 teaspoon salt",
+    "1/2 teaspoon vanilla"
+  ],
+  "modoPreparo": [
+    "Bake at 375-degrees for 12-15 minutes on a greased cookie sheet",
+    "<<<21>>>"
+  ]
+}

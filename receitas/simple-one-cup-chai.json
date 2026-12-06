@@ -1,0 +1,21 @@
+{
+  "id": "simple-one-cup-chai",
+  "titulo": "Simple One Cup Chai",
+  "categoria": "Bebidas",
+  "tempoPreparo": "Não informado",
+  "rendimento": "1 xícara",
+  "imagem": "",
+  "descricao": "Fonte: PDF Starbucks Coffee Recipes, página 7.",
+  "ingredientes": [
+    "1 mug/cup of water",
+    "3/4-inch piece of ginger",
+    "Tea leaves (amount depends on type; the source uses 1½ heaped teaspoons of Darjeeling)",
+    "Milk",
+    "Sugar"
+  ],
+  "modoPreparo": [
+    "mug/cup of water to boil. add a 3/4 inch piece of ginger,",
+    "crushed with a mallet to it and let the water boil a couple of minutes (to get the ginger essence in), then pour over tea-leaves (amt. depends on what tea leaves are used - I use Darjeeling and throw in one and a half heaped tsp) and let steep two mins. or until leaves are settled at the bottom of the pot.",
+    "Pour into mug add milk, sugar and enjoy!"
+  ]
+}
